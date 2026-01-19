@@ -1,0 +1,9 @@
+query,intent
+amazon login,navigational
+open netflix,navigational
+buy iphone 15,transactional
+cheap flights to delhi,transactional
+how to train a neural network,informational
+what is fastapi,informational
+best laptop under 50000,transactional
+github documentation,navigational
